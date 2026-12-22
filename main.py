@@ -17,7 +17,8 @@ RECIPE = (
     "shouts; checkpoint 15.8g. If any supplier IFRA limit is "
     "lower, cut that note to the limit and top up alcohol. "
     "Shake daily week one, cure cool dark 28 days, chill 48 "
-    "hours, coffee-filter clear, paper-test day 7 and 21. "
+    "hours, coffee-filter clear, paper-test day 7 and 21, pear "
+    "first, jasmine-rose heart, vanilla-musk trail. "
     "Patch test inner forearm 24 hours, wash off if it itches."
 )
 
